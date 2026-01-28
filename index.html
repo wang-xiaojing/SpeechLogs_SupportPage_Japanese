@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speech Logs 機能ガイド・サポート</title>
+    <style>
+        :root {
+            --primary-color: #007AFF;
+            --text-color: #333;
+            --bg-color: #f5f5f7;
+            --card-bg: #ffffff;
+            --section-header: #1d1d1f;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        header {
+            background-color: #fff;
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 1px solid #e5e5e5;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(20px);
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            color: var(--section-header);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--section-header);
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        h3 {
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        ul {
+            padding-left: 1.2rem;
+            margin-top: 0.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-left: 0.5rem;
+        }
+
+        .badge-pro {
+            background-color: #FF9500;
+            color: white;
+        }
+
+        .badge-ai {
+            background-color: #AF52DE;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            section {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Speech Logs サポート</h1>
+    </header>
+
+    <div class="container">
+
+        <section id="intro">
+            <h2>Speech Logsについて</h2>
+            <p>Speech Logsは、録音・文字起こし・AIによる整理を統合した高機能ボイスレコーダーアプリです。<br>
+            会議の議事録、アイデアメモ、日記など、音声をテキストと共に管理・活用できます。</p>
+        </section>
+
+        <section id="log-management">
+            <h2>1. ログ管理</h2>
+            <h3>一覧表示</h3>
+            <ul>
+                <li>日付、時刻、タイトル、パート番号を表示します。</li>
+                <li>iCloud同期が有効な場合、クラウドの状態アイコンが表示されます。</li>
+            </ul>
+            <h3>検索・並び替え</h3>
+            <ul>
+                <li>タイトルの一部一致検索が可能です。</li>
+                <li>設定により「日付順」または「タイトル順」に並び替えができます。</li>
+            </ul>
+            <h3>操作</h3>
+            <ul>
+                <li><strong>新規作成:</strong> ＋ボタンで新しいログを作成します。</li>
+                <li><strong>削除:</strong> 一覧をスワイプするか、詳細画面から削除できます。</li>
+            </ul>
+        </section>
+
+        <section id="recording">
+            <h2>2. 録音機能</h2>
+            <h3>基本操作</h3>
+            <ul>
+                <li>ワンタップで録音開始・停止が可能です。</li>
+                <li>録音時間はリアルタイムで表示されます。</li>
+                <li>長時間の録音にも対応し、設定した時間で自動停止する機能や、分割録音（Parts）機能を備えています。</li>
+            </ul>
+            <h3>長時間録音の分割 (Parts)</h3>
+            <ul>
+                <li>1つの録音ファイルのサイズが大きくなりすぎないよう、自動的にパート（Part）に分割して保存します。</li>
+                <li>無料版は最大2パート、Pro版は最大10パートまで連続録音が可能です。</li>
+            </ul>
+        </section>
+
+        <section id="transcription">
+            <h2>3. 文字起こし (Speech Recognition)</h2>
+            <ul>
+                <li>リアルタイムで音声をテキスト化します（日本語対応）。</li>
+                <li>録音中、テキストは自動的にスクロールして表示されます。</li>
+                <li>確定したテキストは音声のタイムスタンプと共に保存され、後から振り返りやすくなっています。</li>
+            </ul>
+        </section>
+
+        <section id="playback">
+            <h2>4. 再生機能</h2>
+            <ul>
+                <li>録音した音声を再生します。</li>
+                <li>一時停止、再開操作が可能です。</li>
+            </ul>
+        </section>
+
+        <section id="editing">
+            <h2>5. 編集とメニュー</h2>
+            <ul>
+                <li>画面上に配置できるフローティング編集メニューから各操作へアクセスできます。</li>
+                <li><strong>フォント調整:</strong> 本文の文字サイズをスライダーで調整できます。</li>
+                <li><strong>コピー:</strong> タイトルや日付などのヘッダー情報付きで本文をコピーできます。<span class="badge badge-pro">Pro</span></li>
+            </ul>
+        </section>
+
+        <section id="apple-intelligence">
+            <h2>6. Apple Intelligence機能 <span class="badge badge-ai">AI</span></h2>
+            <p>最新のApple Intelligenceを活用し、記録をより便利に活用できます。</p>
+            
+            <h3>AIタイトル生成</h3>
+            <ul>
+                <li>文字起こしされた内容を分析し、最適なタイトルを自動生成します。</li>
+                <li>議事録、メモ、日記などのスタイルに合わせて生成されます。</li>
+            </ul>
+
+            <h3>AI本文整理</h3>
+            <ul>
+                <li><strong>AIモード:</strong> 独自のプロンプトで本文を整理・添削します（要約、議事録化、タスク抽出など）。</li>
+                <li><strong>Write Toolsモード:</strong> システム標準のWriting Toolsを使用して文章を校正・編集できます。</li>
+                <li>カスタム指示を追加して、自分好みの整理方法を保存することも可能です。</li>
+            </ul>
+        </section>
+
+        <section id="icloud-pro">
+            <h2>7. Pro機能とiCloud <span class="badge badge-pro">Pro</span></h2>
+            <p>Pro版（有料）にアップグレードすると、以下の機能が解放されます。</p>
+            <ul>
+                <li><strong>iCloud同期:</strong> 複数のデバイス間でログ（音声とテキスト）を同期します。</li>
+                <li><strong>録音機能の拡張:</strong> 録音時間の上限や、分割パート数の上限（最大10）が増加します。</li>
+                <li><strong>高度な編集:</strong> 全選択やフォーマット付きコピー機能などが利用可能になります。</li>
+            </ul>
+        </section>
+
+        <section id="settings">
+            <h2>8. 設定</h2>
+            <p>アプリの挙動をカスタマイズできます。</p>
+            <ul>
+                <li><strong>General:</strong> iCloud同期のオン/オフ、同期頻度の設定。</li>
+                <li><strong>Recording:</strong> 自動停止までの時間、最大パート数。</li>
+                <li><strong>AI:</strong> タイトル生成の長さ、AIテキスト処理の分割単位など。</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>9. お問い合わせ</h2>
+            <ul>
+                <li><strong>Email:</strong> <a href="mailto:appinfo_applestore@yahoo.co.jp">appinfo_applestore@yahoo.co.jp</a></li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; Speech Logs Support</p>
+    </footer>
+
+</body>
+</html>
